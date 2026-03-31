@@ -76,7 +76,7 @@ The dataset contains:
 git clone https://github.com/your-username/retail-sales-analysis.git
 
 
-** AUTHOR **
+## AUTHOR 
 •	** NAME ** -- VAUTREY AKSHIT
 •	** EMAIL ** -- vautreyakshit@gmail.com
 
